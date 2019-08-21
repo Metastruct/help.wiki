@@ -9,7 +9,7 @@ You can Buy and Sell items at Shops with Coins.<br>
 Coins are the "currency" of Metaconstruct, they come in different colors and sizes,<br>
 which results in different values of coins.<br>
 
-Coins can be collected from mining Ores in the Mine and giving them to the Ore NPC in exchange for Coins.<br>
+Coins can be collected from mining Ores in the Mine and trading them to the Ore Merchant Npc in exchange for Coins.<br>
 You can also try fishing and selling things you caught!<br>
 <br>
 They can also be found laying around the map. To find coins easily, buy the Coin detector from a merchant around the Lobby.
