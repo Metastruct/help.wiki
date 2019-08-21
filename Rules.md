@@ -1,5 +1,3 @@
-### Rules
-
 1. Don't spam (Too much)
 2. Don't try to crash the server. (It does that by itself)
 3. Listen to admins.
