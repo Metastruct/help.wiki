@@ -1,6 +1,6 @@
 #### Lua
 You can access the Lua Editor in the "Lua" Tab inside the Chat Window.<br>
-Create and run your own lua scripts by using the Editor or directly in chat with `!lm !pm !l`.<br>
+Create and run your own Lua scripts by using the Editor or directly in Chat with `!lm !pm !l`.<br>
 <br>
 For Help type `!gwiki` which brings you to the [Wiki for GLua](https://wiki.garrysmod.com/page/Category:Lua_Tutorials) <br>
 #### Wiremod
