@@ -4,7 +4,7 @@ The Lobby is your first Spawnpoint on Metastruct. To leave the Lobby you can use
 
 #### Elevators
 throughout the map you can find elevators, that transport you from one location to another. <br>
-To use an ele# vator, look at the destination's name and press your Use key (E by def).
+To use an Elevator, look at the destination's name and press your Use key (E by def).
 #### Zones
 Our map offers the player a vast choice of Areas for their activities.<br>
 The Areas have their own names so you can easily go to them by using `!goto`. <br>
