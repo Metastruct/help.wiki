@@ -1,3 +1,4 @@
+`!goto `
 ##### Main:
 * Build
 * Lobby
