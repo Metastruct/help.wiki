@@ -1,6 +1,6 @@
-##  Welcome to the Metaconstruct help wiki!
+##  Welcome to the Meta Help wiki!
 
-This Server runs Sandbox gamemode with Areas for DM/Roleplay.
+This Server runs Sandbox with an Area for DM/Roleplay.
 
 There are many different things to do here.
 
