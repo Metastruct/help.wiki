@@ -10,7 +10,7 @@
 
 #### More
 * [Scripting](https://github.com/Metastruct/help/wiki/Coding)
-* [Votekicks](https://github.com/Metastruct/help/wiki/Votekicking)
+* [Votekick](https://github.com/Metastruct/help/wiki/Votekicking)
 * [All Zones](https://github.com/Metastruct/help/wiki/Zones)
 * [Server Lag](https://github.com/Metastruct/help/wiki/Server-Performance)
 * [Items, Shops, Coins](https://github.com/Metastruct/help/wiki/Items,-Shops,-Coins)
