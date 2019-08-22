@@ -9,6 +9,7 @@ instead of typing "!", you can also execute any command using `aowl <command>` i
 `!bring` lets you bring friended Players to you. <br>
 `!name` lets you set a custom Name. (`<color=R,G,B>name , ^1-^9name`) <br>
 `!title` lets you set a Title under your Name <br>
+`!achievements, !tasks` shows your locked/unlocked achievments.<br>
 `!respawn, !revive` spawns you at the place you died last <br>
 `!kill` ded <br>
 `!dropcoins <Amount>` Drop coins infront of you <br>
