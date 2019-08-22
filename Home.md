@@ -1,5 +1,5 @@
 ##  Welcome to the Meta Help wiki!
-<img src="https://loadingscreen.metastruct.net/_nuxt/img/9124c6a.png" width="320"><br>
+<img src="https://github.com/Metastruct/help/blob/master/meta.png" width="640"><br>
 This Server runs Sandbox with an Area for DM/Roleplay.
 
 There are many different things to do here.
