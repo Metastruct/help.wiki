@@ -6,14 +6,14 @@
 * [ERROR fixes](https://github.com/Metastruct/help/wiki/How-to-fix-ERRORS)
 * [Useful Tips](https://github.com/Metastruct/help/wiki/Useful-Tips)
 * [Commands](https://github.com/Metastruct/help/wiki/Commands)
-
+* [Items, Shops, Coins](https://github.com/Metastruct/help/wiki/Items,-Shops,-Coins)
 
 #### More
 * [Scripting](https://github.com/Metastruct/help/wiki/Coding)
 * [Votekick](https://github.com/Metastruct/help/wiki/Votekicking)
 * [All Zones](https://github.com/Metastruct/help/wiki/Zones)
 * [Server Lag](https://github.com/Metastruct/help/wiki/Server-Performance)
-* [Items, Shops, Coins](https://github.com/Metastruct/help/wiki/Items,-Shops,-Coins)
+
 
 
 
