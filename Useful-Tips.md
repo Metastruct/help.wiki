@@ -16,3 +16,6 @@ By Holding `Shift + E` mid-air you open a parachute.<br>
 
 **E2/Starfall**<br>
 There is a E2Helper and SFHelper Button in each Editor
+
+**HAX**<br>
+typing `hax` in chat throws a hax monitor (if you have any)
