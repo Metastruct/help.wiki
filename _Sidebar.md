@@ -3,7 +3,7 @@
 #### General
 * [Rules](https://github.com/Metastruct/help/wiki/Rules)
 * [The Metastruct Map](https://github.com/Metastruct/help/wiki/The-Metastruct-Map)
-* [ERROR fixes](https://github.com/Metastruct/help/wiki/How-to-fixes-ERRORS)
+* [ERROR fixes](https://github.com/Metastruct/help/wiki/How-to-fix-ERRORS)
 * [Useful Tips](https://github.com/Metastruct/help/wiki/Useful-Tips)
 * [Commands](https://github.com/Metastruct/help/wiki/Commands)
 
