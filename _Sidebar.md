@@ -1,7 +1,7 @@
 
 [Home](https://github.com/Metastruct/help/wiki/)
 #### General
-* [Rules/Guidelines](https://github.com/Metastruct/help/wiki/Rules-Guidelines)
+* [Rules/Guidelines](https://github.com/Metastruct/help/wiki/Rules-and-guidelines)
 * [The Metastruct Map](https://github.com/Metastruct/help/wiki/The-Metastruct-Map)
 * [ERROR fixes](https://github.com/Metastruct/help/wiki/How-to-fix-ERRORS)
 * [Useful Tips](https://github.com/Metastruct/help/wiki/Useful-Tips)
