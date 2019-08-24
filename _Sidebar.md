@@ -13,7 +13,7 @@
 * [Scripting](https://github.com/Metastruct/help/wiki/Coding)
 * [Votekick](https://github.com/Metastruct/help/wiki/Votekicking)
 * [All zones](https://github.com/Metastruct/help/wiki/Zones)
-* [Server Lag](https://github.com/Metastruct/help/wiki/Server-Performance)
+* [Server performance](https://github.com/Metastruct/help/wiki/Server-Performance)
 
 
 
