@@ -3,9 +3,9 @@
 #### General
 * [Rules/Guidelines](https://github.com/Metastruct/help/wiki/Rules-and-guidelines)
 * [The Metastruct map](https://github.com/Metastruct/help/wiki/The-Metastruct-Map)
-* [Useful Tips](https://github.com/Metastruct/help/wiki/Useful-Tips)
+* [Items, shops, coins](https://github.com/Metastruct/help/wiki/Items,-Shops,-Coins)
+* [Useful tips](https://github.com/Metastruct/help/wiki/Useful-Tips)
 * [Commands](https://github.com/Metastruct/help/wiki/Commands)
-* [Items, Shops, Coins](https://github.com/Metastruct/help/wiki/Items,-Shops,-Coins)
 * [Troubleshooting](https://github.com/Metastruct/help/wiki/Troubleshooting)
 
 #### More
