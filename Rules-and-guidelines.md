@@ -3,7 +3,10 @@
 
 Metastruct does not have rules. <br>
 That being said malicious behaviour including but not limited to prop spam, chat spam, server crashers etc. will still get punished accordingly as the acting admin sees fit.
-#### Banni
+
+***
+
+### Banni
 Our ban sytem works differently, you won't get kicked automatically after a ban but instead you are allowed
 to stay on the server and move around but only have limited interaction with other players or objects. <br>
 If you think your ban is incorrect then type this in console: <br>
