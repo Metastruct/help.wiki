@@ -1,5 +1,5 @@
 # Guidelines
-1. Use common sense
+* Use common sense
 
 Metastruct does not have rules. <br>
 That being said malicious behaviour including but not limited to prop spam, chat spam, server crashers etc. will still get punished accordingly as the acting admin sees fit.
