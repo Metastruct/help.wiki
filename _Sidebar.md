@@ -12,7 +12,7 @@
 * [Customization](https://github.com/Metastruct/help/wiki/Character-customization)
 * [Scripting](https://github.com/Metastruct/help/wiki/Coding)
 * [Votekick](https://github.com/Metastruct/help/wiki/Votekicking)
-* [All Zones](https://github.com/Metastruct/help/wiki/Zones)
+* [All zones](https://github.com/Metastruct/help/wiki/Zones)
 * [Server Lag](https://github.com/Metastruct/help/wiki/Server-Performance)
 
 
