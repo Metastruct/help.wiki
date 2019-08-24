@@ -25,6 +25,7 @@ instead of typing "!", you can also execute any command using `aowl <command>` i
 `!tod <time>` (+1k hours) <br>
 `!knife` enters the queue for knife duel game <br>
 `!achievements, !tasks` shows your locked/unlocked achievments.<br>
+`!retry` Reconnects to the server.<br>
 
 
 
