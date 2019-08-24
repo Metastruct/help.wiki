@@ -9,6 +9,7 @@
 * [Items, Shops, Coins](https://github.com/Metastruct/help/wiki/Items,-Shops,-Coins)
 
 #### More
+* [Customization](https://github.com/Metastruct/help/wiki/Character-customization)
 * [Scripting](https://github.com/Metastruct/help/wiki/Coding)
 * [Votekick](https://github.com/Metastruct/help/wiki/Votekicking)
 * [All Zones](https://github.com/Metastruct/help/wiki/Zones)
