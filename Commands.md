@@ -13,6 +13,8 @@ instead of typing "!", you can also execute any command using `aowl <command>` i
 `!togglegoto` disallows players (except friends) to teleport to you.<br>
 `!cmd pac_enable <1 or 0>` Enable/Disable Pac3<br>
 `!cmd autojump <1 or 0>` Enable/Disable Autojumping<br>
+`!cmd webbrowser_enabled 1` Enable/Disable ingame-browser<br>
+`!cmd tts_enabled <1 or 0>` Enable/Disable Text-To-Speech<br>
 
 **update**<br>
 `!goto ` teleports you to a player or location<br>
