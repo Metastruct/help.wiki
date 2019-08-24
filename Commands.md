@@ -1,34 +1,60 @@
-instead of typing "!", you can also execute any command using `aowl <command>` in the console! <br>
-#### List of Useful Commands:
+Instead of typing "!", you can also execute any command using `aowl <command>` in the console! <br>
 
-**character**<br>
-`!name` lets you set a custom Name. (`<color=R,G,B>name , ^1-^9name`) <br>
-`!title` lets you set a Title under your Name <br>
-`!kill` ded <br>
-`!dropcoins <Amount>` Drop coins infront of you <br>
-`!bring` lets you bring friended Players to you. <br>
-`!respawn, !revive` spawns you at the place you died last <br>
+### List of useful commands:
 
-**toggle**<br>
-`!togglegoto` disallows players (except friends) to teleport to you.<br>
-`!cmd pac_enable <1 or 0>` Enable/Disable Pac3<br>
-`!cmd autojump <1 or 0>` Enable/Disable Autojumping<br>
-`!cmd webbrowser_enabled 1` Enable/Disable ingame-browser<br>
-`!cmd tts_enabled <1 or 0>` Enable/Disable Text-To-Speech<br>
+#### **Overall:**
+* `!name <text>`
+  * Set a custom name (`<color=R,G,B>name , ^1-^9name`).
+* `!title` 
+  * Set a title under your name.
+* `!kill`
+  * Kills you!
+* `!dropcoins <amount>` 
+  * Drop coins infront of you.
+* `!bring <text>` 
+  * Bring friends to you.
+* `!respawn, !revive`
+  * Spawns you at the place you died last.
+* `!togglegoto` 
+  * Disallows players (except friends) to teleport to you.
+* `!togglebring` 
+  * Disallows friends (except admins) to bring you.
+***
 
-**update**<br>
-`!goto ` teleports you to a player or location<br>
-`!cmd pac_restart` this resets Pac3.<br>
-`!fixpac` fixes Pac3 not being loaded or shown.<br>
-`!fullupdate` fixes invisible weapons and other mysterious bugs.<br>
+**Update**
+* `!goto `
+  * Teleports you to a player or location.
+* `!cmd pac_restart` 
+  * Restarts PAC3.
+* `!fixpac`
+  * Fixes PAC3 not being loaded or shown.
+* `!fullupdate` 
+  * Fixes invisible weapons and other mysterious bugs.
 
-**other**<br>
-`!votekick player, reason` [votekicking](https://github.com/Metastruct/help/wiki/Votekicking) <br>
-`!tod <time>` (+1k hours) <br>
-`!knife` enters the queue for knife duel game <br>
-`!achievements, !tasks` shows your locked/unlocked achievments.<br>
-`!retry` Reconnects to the server.<br>
+***
 
+**Console commands**
+* `!cmd pac_enable <1 or 0>` 
+  * Enable/Disable PAC3.
+* `!cmd autojump <1 or 0>` 
+  * Enable/Disable autojumping.
+* `!cmd webbrowser_enabled 1` 
+  * Enable/Disable ingame-browser.
+* `!cmd tts_enabled <1 or 0>` 
+  * Enable/Disable Text-To-Speech.
 
+***
+
+**Other**<br>
+* `!votekick player, reason` 
+  * [Votekicking.](https://github.com/Metastruct/help/wiki/Votekicking)
+* `!tod <time>`
+  * Changes the time of day (+1000 hours playtime required).
+* `!knife`
+  * Enters the queue for a kniving duel game.
+* `!achievements, !tasks`
+  * Shows you your locked/unlocked achievments.
+* `!retry` 
+  * Reconnects to the server.
 
 *and many more..*
