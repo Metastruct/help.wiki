@@ -9,3 +9,7 @@ http://metastruct.net/addons
 #### PlayX, Mediaplayer
 If you see a Black screen on PlayX and Mediaplayers, it can be because you are not using the Chromium branch.<br>
 To use the Chromium Branch, Close Garry's Mod. Then go into Steam -> Garry's Mod - Properties -> BETAS , and select `chromium -`
+
+#### ACF
+The Armoured Combat Framework includes Weapons and Vehicle parts that some players might use.<br>
+You can install ACF here: [ACF install instructions](https://github.com/nrlulz/ACF/blob/master/readme.txt)
