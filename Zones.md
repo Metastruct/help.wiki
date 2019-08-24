@@ -1,13 +1,15 @@
-`!goto `
-##### Main:
-* Build
-* Lobby
-* RP,DM
-* Fish
-* Cave
-* Hell
+`!goto <location>`
+### Main:
+  * Build
+  * Lobby
+  * RP
+    * DM
+    * Deathmatch
+  * Fish
+  * Cave
+  * Hell
 
-##### Other:
+### Other:
 * Core
 * Club
 * Loop
