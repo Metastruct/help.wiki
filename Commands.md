@@ -19,7 +19,6 @@ Instead of typing "!", you can also execute any command using `aowl <command>` i
   * Disallows players (except friends) to teleport to you.
 * `!togglebring` 
   * Disallows friends (except admins) to bring you.
-***
 
 **Update**
 * `!goto `
@@ -31,8 +30,6 @@ Instead of typing "!", you can also execute any command using `aowl <command>` i
 * `!fullupdate` 
   * Fixes invisible weapons and other mysterious bugs.
 
-***
-
 **Console commands**
 * `pac_enable <1 or 0>` 
   * Enable/Disable PAC3.
@@ -42,8 +39,6 @@ Instead of typing "!", you can also execute any command using `aowl <command>` i
   * Enable/Disable ingame-browser.
 * `tts_enabled <1 or 0>` 
   * Enable/Disable Text-To-Speech.
-
-***
 
 **Other**<br>
 * `!votekick player, reason` 
