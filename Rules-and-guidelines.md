@@ -1,4 +1,4 @@
-# Guidelines
+### Guidelines
 * Use common sense
 
 Metastruct does not have rules. <br>
