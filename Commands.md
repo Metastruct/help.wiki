@@ -34,13 +34,13 @@ Instead of typing "!", you can also execute any command using `aowl <command>` i
 ***
 
 **Console commands**
-* `!cmd pac_enable <1 or 0>` 
+* `pac_enable <1 or 0>` 
   * Enable/Disable PAC3.
-* `!cmd autojump <1 or 0>` 
+* `autojump <1 or 0>` 
   * Enable/Disable autojumping.
-* `!cmd webbrowser_enabled 1` 
+* `webbrowser_enabled 1` 
   * Enable/Disable ingame-browser.
-* `!cmd tts_enabled <1 or 0>` 
+* `tts_enabled <1 or 0>` 
   * Enable/Disable Text-To-Speech.
 
 ***
