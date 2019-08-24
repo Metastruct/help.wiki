@@ -57,4 +57,4 @@ Instead of typing "!", you can also execute any command using `aowl <command>` i
 * `!retry` 
   * Reconnects to the server.
 
-*and many more..*
+and many more!
