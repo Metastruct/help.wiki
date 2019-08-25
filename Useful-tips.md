@@ -18,4 +18,4 @@ By holding `Shift + E` mid-air you open a parachute.<br>
 There is a E2Helper and SFHelper Button in each editor.
 
 ### HAX
-Typing `hax` in chat throws a hax monitor (if you have any).
+Typing `hax` in chat throws a hax monitor (if you have any in the inventory).
