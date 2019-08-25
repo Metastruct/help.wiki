@@ -13,4 +13,4 @@ Coins are the "currency" of Meta Construct, they come in different colors and si
 Coins can be collected from mining ores in the mine and trading them to the ore merchant NPC.<br>
 You can also try fishing and selling the things you caught!<br>
 <br>
-Coins can also be found laying around the map. To find coins easily, buy the `Coin Detector` from a merchant around the Lobby.
+Coins can also be found laying around the map. To find coins easily, buy the `Coin Detector` from a merchant around the Lobby. -
