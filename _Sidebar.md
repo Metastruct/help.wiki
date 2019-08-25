@@ -9,7 +9,7 @@
 * [Troubleshooting](https://github.com/Metastruct/help/wiki/Troubleshooting)
 
 #### More
-* [Customization](https://github.com/Metastruct/help/wiki/Character-customization)
+* [Customization](https://github.com/Metastruct/help/wiki/Customization)
 * [Scripting](https://github.com/Metastruct/help/wiki/Coding)
 * [Votekick](https://github.com/Metastruct/help/wiki/Votekicking)
 * [All zones](https://github.com/Metastruct/help/wiki/Zones)
