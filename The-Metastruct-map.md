@@ -1,6 +1,6 @@
 Metaconstruct has its own set of maps that are named gm_construct_m\<Version\>. <br>
 ### Lobby
-The lobby is your starting area on Metastruct. To leave the lobby you can use one of the elevators or use goto.
+The lobby is your starting area on Metastruct. To leave the lobby you can use one of the elevators or use `!goto`.
 
 ### Elevators
 Throughout the map you can find elevators, that transport you from one location to another. <br>
