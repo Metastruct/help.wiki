@@ -9,7 +9,7 @@ This allows them to physgun you and control your props/entities.
 Type `!box` to turn yourself into a box!<br>
 
 ### Autojump
-Type `autojump 1` into your console to enable autojumping when holding spacebar.<br>
+Type `autojump 1` into your console to enable autojumping when holding Spacebar.<br>
 
 ### Parachute
 By holding `Shift + E` mid-air you open a parachute.<br>
