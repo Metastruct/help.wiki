@@ -7,4 +7,4 @@ With `!votekick player, reason` you can votekick players who are misbehaving.<br
 * "Mingebag"
 
 
-Remember that abusing the votekick system can get you banned!
+**Remember that abusing the votekick system can get you banned!**
