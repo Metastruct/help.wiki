@@ -15,7 +15,7 @@ Type `autojump 1` into your console to enable autojumping when holding Spacebar.
 By holding `Shift + E` mid-air you open a parachute.<br>
 
 ### E2/Starfall
-There is a E2Helper and SFHelper Button in each editor.
+There is a E2Helper button in the E2 Editor and a SFHelper button in the Starfall Editor.
 
 ### HAX
 Typing `hax` in chat throws a hax monitor (if you have any in the inventory).
