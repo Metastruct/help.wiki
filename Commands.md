@@ -46,6 +46,8 @@ with the downside of not having a GUI.
   * Enable/Disable in-game web browser.
 * `tts_enabled <1 or 0>` 
   * Enable/Disable Text-To-Speech.
+* `physgun_buildmode <1 or 0>` 
+  * Enable/Disable the physgun building mode.
 
 **Other**<br>
 * `!votekick player, reason` 
