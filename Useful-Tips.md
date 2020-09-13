@@ -3,7 +3,10 @@ You can sit anywhere by looking at the ground and holding `ALT` + `E`.<br>
 
 ### Adding Friends
 You can open the scoreboard with `Tab` and friend players to the left next to their avatar.<br>
-This allows them to physgun you and control your props/entities.
+This allows them to physgun you and control your props/entities.<br>
+<br>
+Alternatively you can use the !friend command followed by the players name to do this.<br>
+Example: !friend EpicPlayer123
 
 ### Box
 Type `!box` to turn yourself into a box!<br>
