@@ -23,3 +23,6 @@ There is a E2Helper button in the E2 Editor and a SFHelper button in the Starfal
 
 ### HAX
 Typing `hax` in chat throws a hax monitor (if you have any in the inventory).
+
+### Building
+You can access the build zone via televators or using the `!go build` command.
